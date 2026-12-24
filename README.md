@@ -1,6 +1,6 @@
 # Stocks as Markov Chains
 
-Code and results for our paper on how much memory stock prices have, by Adam Deng, Cenhao Zhu, and Daniel Benavides.
+Code and results for our paper "Stocks as Markov Chains: Memorable and Concordant", by Adam Deng, Cenhao Zhu, and Daniel Benavides.
 
 We turn each stock's price movements into a Markov chain and ask how many of its past movements help predict the next one. **Concordance** scores how closely the sequences of movements we observe match what a chain with 0, 1, or 2 steps of memory would produce. We then compare that score with what random data would get.
 
