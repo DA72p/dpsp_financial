@@ -1,0 +1,12 @@
+,concordance,G2 (KL),chi-square
+"real hourly, vs 0 steps",28,29,29
+"real hourly, vs 1 steps",4,4,5
+"real daily, vs 0 steps",24,23,27
+"real daily, vs 1 steps",10,8,10
+"real daily, same dates, vs 0 steps",9,9,9
+"real daily, same dates, vs 1 steps",4,4,4
+"planted 0, vs 0 steps, first 726 hourly moves (false alarms)",0,0,0
+"planted 1, vs 1 steps, first 726 hourly moves (false alarms)",1,2,2
+"planted 1, vs 0 steps, first 726 hourly moves",3,2,3
+"planted 2, vs 0 steps, first 726 hourly moves",4,4,3
+"planted 2, vs 1 steps, first 726 hourly moves",3,1,1

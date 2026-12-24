@@ -1,0 +1,13 @@
+,value
+consecutive-day moves of at least 0.5%,0.7741272419852137
+consecutive-day moves of at least 1%,0.5865298544574479
+intraday moves of at least 0.2%,0.692377408891433
+intraday moves of at least 0.5%,0.3775996947147491
+"mean absolute daily move, %, hourly window",2.0704097969900768
+"mean absolute daily move, %, since 2015",1.94641515843861
+"mean absolute hourly move, %",0.6608998047355914
+"median price change, %, hourly window",32.25126850835287
+overnight moves of at least 0.2%,0.8320922069914148
+overnight moves of at least 0.5%,0.6153773182184699
+weekend moves of at least 0.5%,0.7744356200362704
+weekend moves of at least 1%,0.5810768557313489
